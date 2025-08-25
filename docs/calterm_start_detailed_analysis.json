@@ -1,0 +1,84 @@
+{
+  "protocols": {
+    "KWP": [
+      "$KWP",
+      "KWP:"
+    ],
+    "UDS": [
+      ",Uds'q"
+    ]
+  },
+  "functions": {
+    "Registry Operations": [
+      "RegQueryValueExW"
+    ],
+    "Network Operations": [
+      "WTSSendMessageW"
+    ],
+    "Assembly Calls": [],
+    "Jump Instructions": [
+      "96926b:\tff e5                \tjmp    *%ebp",
+      "9692e2:\te9 5c 9e 03 00       \tjmp    0x9a3143",
+      "9690a1:\t75 4d                \tjne    0x9690f0",
+      "96919d:\te9 a6 fc 02 00       \tjmp    0x998e48",
+      "96918e:\te9 e4 2a 23 00       \tjmp    0xb9bc77",
+      "969132:\tff e7                \tjmp    *%edi",
+      "969189:\te9 0d 0c 07 00       \tjmp    0x9d9d9b",
+      "969285:\t0f 84 2c d9 15 00    \tje     0xac6bb7",
+      "969195:\te9 90 f9 0a 00       \tjmp    0xa18b2a",
+      "9691e5:\te9 02 d0 12 00       \tjmp    0xa961ec",
+      "969299:\te9 13 d9 15 00       \tjmp    0xac6bb1",
+      "9692af:\tff e5                \tjmp    *%ebp",
+      "9692d3:\te9 0d 28 0d 00       \tjmp    0xa3bae5",
+      "969266:\te9 b0 e3 06 00       \tjmp    0x9d761b",
+      "969280:\te9 bc cf 02 00       \tjmp    0x996241",
+      "9691a9:\te9 51 75 00 00       \tjmp    0x9706ff",
+      "96912d:\te9 37 a5 0c 00       \tjmp    0xa33669",
+      "9691ae:\te9 08 11 04 00       \tjmp    0x9aa2bb",
+      "969201:\te9 8b 14 19 00       \tjmp    0xafa691",
+      "9691c4:\te9 70 d8 06 00       \tjmp    0x9d6a39"
+    ]
+  },
+  "error_messages": [],
+  "version_info": [
+    "GetFileVersionInfoSizeW",
+    "GetVersion",
+    "GetVersionExW",
+    "version.dll"
+  ],
+  "file_operations": [],
+  "network_operations": [],
+  "registry_operations": [],
+  "cummins_specific": [
+    "Calterm_start.exe",
+    "eCM#"
+  ],
+  "calibration_related": [
+    "This program must be run under Win32",
+    ":MAp",
+    "m,MAP<"
+  ],
+  "diagnostic_codes": [
+    "FDTcK"
+  ],
+  "protocol_implementations": {
+    "OBD": [
+      "DTC: FDTcK"
+    ]
+  },
+  "configuration_data": {
+    "file_extensions": [
+      "version.dll",
+      "Calterm_start.exe"
+    ],
+    "registry_keys": [],
+    "configuration_files": [],
+    "default_values": []
+  },
+  "statistics": {
+    "total_protocols_found": 3,
+    "total_functions_found": 22,
+    "total_error_messages": 0,
+    "total_cummins_specific": 2
+  }
+}

@@ -1,0 +1,102 @@
+Failed to send ECM_ID request on the datalink.
+Device is discovered/detected to have claimed address FE. Address FE is reserved for Cannot Claim Address and cannot be claimed.
+Timeout specified is not sufficient to perform RequestAddressClaim.
+Network object already exists.
+Invalid XML for Address
+No Address available
+Optimization process cannot be applied to J1708 network.
+ECM_ID request was successfully sent on the datalink
+Address claim completed.
+Address
+ECMIdentification
+DeviceAddress
+J1708
+J1939
+ECMCode
+HarnessKeyECMInstance
+ECM_Identifier
+CDeviceInfo::get_Address
+ECMB
+CDeviceInfo::get_ECMCode
+ECM code property is not supported by the product
+CDeviceInfo::get_HarnessKeyECMInstance
+HarnessKey ECM instance property is not supported by the product
+CDeviceInfo::get_ArbitraryAddressCapable
+XKcheckECMSecurity() failed to get Module Phase!
+Unable to retrieve byte order information from metadata or the ECM
+DEVCTRL_CPPJ1708_32
+DEVCTRL_CPPJ1708_16_NOCRC
+DEVCTRL_CPPJ1708_16
+dclDeviceConfiguration/protocol/InstructionProtocol
+J1708Device.cpp
+CJ1708Device::IssueReadRequest
+Failed to access result from 			          GetDataByAddress in CJ1708Device.
+Failed to initialize return                value in GetDataByAddress.
+InstructionProtocol
+Received ECM_ID %s from address %d.
+bsECMId
+lDeviceAddress
+CJ1708Network::DetectPresence
+J1708Network.cpp
+No response received for ECM_ID request from address %d.
+CJ1708Network::IssueModuleIdentifierReadRequest
+Requesting ECM_ID from address %d.
+dclDeviceConfiguration/sourceDestinationAddress/sourceAddress
+dclDeviceConfiguration/sourceDestinationAddress/destinationAddress
+dclDeviceConfiguration/sourceDestinationAddress
+sourceAddress
+destinationAddress
+sourceDestinationAddress
+J1939Device.cpp
+CJ1939Device::IssueReadRequest
+CJ1939Network::LoadToolContextAndCLIPSessionConfiguration
+localAddress
+AddressClaimed
+GetAddressesClaimed
+5CJ1939Network::DetectPresence
+J1939Network.cpp
+CJ1939Network::GetComponentIdentification
+CJ1939Network::Transmit
+d:\ProtocolLog.txt
+CJ1939Network::ReceiveMailboxMessage
+CJ1939Network::StaticDetect
+<ModuleDetection><Type>DeviceAddress</Type></ModuleDetection>
+Network.cpp
+PhaseIdentifierECMB.cpp
+GetProcAddress
+.?AVCJ1708Device@@
+.?AVCJ1708Network@@
+.?AVCNetwork@@
+.?AVCJ1939Device@@
+.?AVCJ1939Network@@
+.?AV?$IDispEventImpl@$0A@VCJ1939Network@@$1?DIID__ICIReceiveMailboxEvent@@3U_GUID@@B$1?LIBID_CILDCLDEVICECONTROLLib@@3U3@B$00$0A@VCComTypeInfoHolder@ATL@@@ATL@@
+.?AV?$IDispEventSimpleImpl@$0A@VCJ1939Network@@$1?DIID__ICIReceiveMailboxEvent@@3U_GUID@@B@ATL@@
+.?AVCPhaseIdentifierECMB@@
+AddressW
+pAddress
+lAddress
+]ECMCodeW
+IpECMCode 
+HarnessKeyECMInstanceWWW
+pHarnessKeyECMInstanceWW 
+rArbitraryAddressCapableW
+7pArbitraryAddressCapable
+The module identifier (also known as ECM Identifier) of the module.WWW$
+The module (ECM) part number number.WW&
+The module (ECM) serial number number.5
+Calibration identifier for the ECM+
+Identity number of ECM assigned by manufacturer.WW
+ECU instance of the ECM.WW
+Function of the ECM.WW
+Function instance of the ECM.W
+Vehicle system for the ECM.WWW$
+Vehicle system instance for the ECM.WW
+Industry group of the ECM.K
+Arbitrary address capable which indicates whether ECM is self configurable.WWW
+Returns ByteOrder of the ECMWW
+Returns PartNumber of the ECMW
+This is a read-only property that returns whether the Gateway functionality is active in the ECM.W
+VeriSign Trust Network1;09
+VeriSign Trust Network1:08
+VeriSign Trust Network1;09
+VeriSign Trust Network1;09
